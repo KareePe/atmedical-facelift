@@ -57,14 +57,13 @@
     <link rel="icon" type="image/png" href="favicon.png" />
     <link rel="apple-touch-icon" href="favicon.png" />
 
-    <!-- Preload รูป LCP ของ hero (bg-hero = background-image ของ section#home) วางก่อน CSS ให้เริ่มโหลดเร็วที่สุด -->
-    <link rel="preload" as="image" href="assets/img/bg-hero.webp" fetchpriority="high" />
+    <!-- Preload รูป LCP: รูปแรกของ Baby Face Lift (section แรกของหน้า เรนเดอร์จาก program-list.js) วางก่อน CSS ให้เริ่มโหลดเร็วที่สุด -->
     <link
       rel="preload"
       as="image"
-      href="assets/img/hero-person.webp"
-      imagesrcset="assets/img/hero-person-400.webp 400w, assets/img/hero-person.webp 575w"
-      imagesizes="(min-width: 1280px) 575px, 316px"
+      href="assets/img/baby-1.webp"
+      imagesrcset="assets/img/baby-1-560.webp 560w, assets/img/baby-1.webp 1014w"
+      imagesizes="(min-width: 1280px) 507px, 275px"
       fetchpriority="high"
     />
 
@@ -315,7 +314,7 @@
       class="bg-header sticky top-0 z-40 h-[64px] xl:h-[155px] xl:data-[scrolled=true]:h-[100px] transition-[height] duration-300 motion-reduce:transition-none"
     >
       <div class="mx-auto h-full max-w-[1200px] px-[16px] xl:px-0 flex items-center justify-between">
-        <a href="#home" aria-label="AT Medical Clinic" class="relative block w-[167px] h-[24px] xl:w-[380px] xl:h-[55px]">
+        <a href="#top" aria-label="AT Medical Clinic" class="relative block w-[167px] h-[24px] xl:w-[380px] xl:h-[55px]">
           <img src="assets/img/icons/logo-main-d.svg" alt="" class="absolute left-0 top-0 w-full h-auto" />
           <img src="assets/img/icons/logo-by-d.svg" alt="" class="absolute left-[58.77%] bottom-0 w-[41.1%] h-auto" />
         </a>
@@ -330,6 +329,19 @@
     </header>
 
     <main>
+      <!-- ===== โปรแกรม + Real Case: เรนเดอร์จาก assets/js/program-list.js / story-list.js ===== -->
+      <div id="program-baby-mount"></div>
+
+      <section id="story-baby" class="bg-story-a pt-[54px] pb-[46px] xl:pt-[82px] xl:pb-[94px]" aria-labelledby="story-baby-title">
+        <div class="mx-auto w-full max-w-[1108px] px-[16px] xl:px-0 flex flex-col items-center gap-[30px] xl:gap-[52px]">
+          <div class="flex flex-col items-center gap-[9px] text-center">
+            <h2 id="story-baby-title" class="font-bold text-lilac text-[40px] leading-[50px] xl:text-[46px]">Real Case Story</h2>
+            <p class="text-white text-[28px] leading-[30px] xl:text-[32px] xl:leading-[40px]">โปรแกรมใหม่ล่าสุด BABY FACE LIFT</p>
+          </div>
+          <div class="story-list w-full" data-set="baby"></div>
+        </div>
+      </section>
+
       <!-- ===== Hero ===== -->
       <section id="home" role="img" aria-label="คุณเชน จตุพล รีวิวศัลยกรรมดึงหน้าที่ AT Medical Clinic" class="bg-hero relative overflow-hidden xl:h-[725px]">
         <div class="relative z-10 mx-auto w-full max-w-[390px] xl:max-w-[1200px] px-[25px] xl:px-0 pt-[30px] xl:pt-[52px] flex flex-col items-center xl:items-start gap-[15px] xl:gap-[20px]">
@@ -385,7 +397,7 @@
             alt=""
             width="575"
             height="698"
-            fetchpriority="high"
+            loading="lazy"
             class="hero-person absolute bottom-0 left-[68px] w-[316px] h-auto xl:left-[calc(50%_+_70px)] xl:w-[575px]"
           />
           <figure class="absolute z-10 left-[30px] top-[199px] w-[205px] h-[148px] xl:left-[calc(50%_+_36px)] xl:top-[502px] xl:w-[380px] xl:h-[141px] xl:justify-center rounded-[20px] bg-white shadow-soft px-[10px] py-[15px] xl:p-[20px] flex flex-col items-center justify-center gap-[10px] text-center">
@@ -397,19 +409,6 @@
             </blockquote>
             <figcaption class="font-bold text-plum text-[18px] leading-[18px] xl:text-[24px] xl:leading-[25px]">-เชน จตุพล -</figcaption>
           </figure>
-        </div>
-      </section>
-
-      <!-- ===== โปรแกรม + Real Case: เรนเดอร์จาก assets/js/program-list.js / story-list.js ===== -->
-      <div id="program-baby-mount"></div>
-
-      <section id="story-baby" class="bg-story-a pt-[54px] pb-[46px] xl:pt-[82px] xl:pb-[94px]" aria-labelledby="story-baby-title">
-        <div class="mx-auto w-full max-w-[1108px] px-[16px] xl:px-0 flex flex-col items-center gap-[30px] xl:gap-[52px]">
-          <div class="flex flex-col items-center gap-[9px] text-center">
-            <h2 id="story-baby-title" class="font-bold text-lilac text-[40px] leading-[50px] xl:text-[46px]">Real Case Story</h2>
-            <p class="text-white text-[28px] leading-[30px] xl:text-[32px] xl:leading-[40px]">โปรแกรมใหม่ล่าสุด BABY FACE LIFT</p>
-          </div>
-          <div class="story-list w-full" data-set="baby"></div>
         </div>
       </section>
 

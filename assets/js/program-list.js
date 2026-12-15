@@ -184,7 +184,7 @@ const PROGRAM_ITEMS = [
               .map(
                 (src, i) => `
               <div class="swiper-slide">
-                <img src="${esc(src)}" ${srcsetAttr(src, "(min-width: 1280px) 507px, 275px")} alt="ภาพก่อนและหลังทำ ${esc(item.bar)} เคสที่ ${i + 1}" loading="lazy" class="w-full aspect-[507/456] object-cover rounded-[18px] xl:rounded-[30px]" />
+                <img src="${esc(src)}" ${srcsetAttr(src, "(min-width: 1280px) 507px, 275px")} alt="ภาพก่อนและหลังทำ ${esc(item.bar)} เคสที่ ${i + 1}" ${item.id === "baby" && i === 0 ? 'fetchpriority="high"' : 'loading="lazy"'} class="w-full aspect-[507/456] object-cover rounded-[18px] xl:rounded-[30px]" />
               </div>`,
               )
               .join("")}

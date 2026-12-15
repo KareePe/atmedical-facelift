@@ -1,15 +1,13 @@
 // ===== Back to top =====
-// แสดงปุ่มก็ต่อเมื่อเลื่อนผ่าน section hero (#home) ไปแล้ว
+// แสดงปุ่มก็ต่อเมื่อเลื่อนลงมาเกิน 1 หน้าจอแล้ว
 (function () {
   const btn = document.getElementById("back-to-top");
-  const hero = document.getElementById("home");
-  if (!btn || !hero) return;
+  if (!btn) return;
 
   let ticking = false;
 
   function update() {
-    const heroBottom = hero.offsetTop + hero.offsetHeight;
-    btn.dataset.visible = String(window.scrollY > heroBottom);
+    btn.dataset.visible = String(window.scrollY > window.innerHeight);
     ticking = false;
   }
 
