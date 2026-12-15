@@ -308,6 +308,17 @@
     height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <!-- End Google Tag Manager (noscript) -->
 
+    <!-- ===== Preloader ===== -->
+    <div
+      id="preloader"
+      class="fixed inset-0 z-[9999] flex flex-col items-center justify-center gap-[20px] bg-lilac-pale transition-opacity duration-500 motion-reduce:transition-none"
+    >
+      <img src="assets/img/icons/logo-main-d.svg" alt="AT Medical Clinic" class="w-full max-w-[200px]" />
+      <div
+        class="w-[44px] h-[44px] rounded-full border-4 border-lilac border-t-plum animate-spin motion-reduce:animate-none"
+      ></div>
+    </div>
+
     <!-- ===== Header ===== -->
     <header id="header"
       data-scrolled="false"
@@ -569,6 +580,7 @@
 
     <!-- Scripts ของหน้านี้ (utils.js ต้องมาก่อนไฟล์ที่ใช้ esc/escBr) -->
     <script src="assets/js/utils.js"></script>
+    <script src="assets/js/preloader.js"></script>
     <script src="assets/js/program-list.js"></script>
     <script src="assets/js/story-list.js"></script>
     <script src="assets/js/reason-list.js"></script>
